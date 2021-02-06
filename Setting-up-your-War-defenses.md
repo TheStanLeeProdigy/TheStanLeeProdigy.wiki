@@ -11,3 +11,6 @@ Any squad under about 20K is largely useless in War. On defense, it's no better 
 
 ## At least eight squads on offense
 You get eight free attacks in each war, plus up to a few more if you spend points on War Energy refills. Since each offense squad can attack only one, make sure that you have at least eight squads on offense to avoid wasting War Energy.
+
+## Pay attention to War-specific ability bonuses
+Some squads (e.g., Power Armor, X-Force) have extra bonuses to their abilities when used on War Offense. Other squads (e.g., Asgardians, Hydra) have bonuses when used on War Defense. In these cases, you should generally assign a squad to whichever side gives it a bonus.
