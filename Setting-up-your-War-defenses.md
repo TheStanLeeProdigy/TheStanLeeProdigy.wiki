@@ -14,3 +14,6 @@ You get eight free attacks in each war, plus up to a few more if you spend point
 
 ## Pay attention to War-specific ability bonuses
 Some squads (e.g., Power Armor, X-Force) have extra bonuses to their abilities when used on War Offense. Other squads (e.g., Asgardians, Hydra) have bonuses when used on War Defense. In these cases, you should generally assign a squad to whichever side gives it a bonus.
+
+## Favor offense slightly over defense
+Try to put about 2 strong squads on offense for every strong squad you put on defense. For weaker squads (under 100K) divide them closer to 50/50.
