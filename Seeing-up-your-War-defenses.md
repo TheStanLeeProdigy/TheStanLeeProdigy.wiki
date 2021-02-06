@@ -1,0 +1,1 @@
+Every player should set up War defenses as soon as possible after joining the alliance. Once set up, your defenses stay in place for future wars unless you go back and change them. You'll want to go back and review your defenses every week or two to adjust them based on new characters you've unlocked or leveled up.
