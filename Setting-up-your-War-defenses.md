@@ -1,4 +1,13 @@
 Every player should set up War defenses as soon as possible after joining the alliance. Once set up, your defenses stay in place for future wars unless you go back and change them. You'll want to go back and review your defenses every week or two to adjust them based on new characters you've unlocked or leveled up.
 
 # Pick a room to defend
-Each player defends one half of a room in the helicarrier. Just pick any unoccupied room half to set up your defenses for now. The officers will shuffle players around between rooms to implement our overall defense strategy. 
+Each player defends one half of a room in the helicarrier. Just pick any unoccupied room half to set up your defenses for now. The officers will shuffle players around between rooms to implement our overall defense strategy.
+
+# Pick squads for defense
+Each character on your roster can be used either to attack or to defend, but not both. Figure out which of your squads you want on offense and which you want on defense. When making your choice, consider all of the following points:
+
+## No weaklings
+Any squad under about 20K is largely useless in War. On defense, it's no better than the default S.H.I.E.L.D. defense squad. On offense, it will probably just lose to even the default S.H.I.E.L.D. defense squad.
+
+## At least eight squads on offense
+You get eight free attacks in each war, plus up to a few more if you spend points on War Energy refills. Since each offense squad can attack only one, make sure that you have at least eight squads on offense to avoid wasting War Energy.
