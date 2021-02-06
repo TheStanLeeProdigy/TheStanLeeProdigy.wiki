@@ -17,3 +17,15 @@ Some squads (e.g., Power Armor, X-Force) have extra bonuses to their abilities w
 
 ## Favor offense slightly over defense
 Try to put about 2 strong squads on offense for every strong squad you put on defense. For weaker squads (under 100K) divide them closer to 50/50.
+
+## Example
+Suppose you have the following squads;
+- Asgardians (250K)
+- Sinister Six (225K)
+- X-Force (200K)
+- Punfenders (175K)
+- Hydra (150K)
+- Power Armor (125K)
+- Eight squads under 100K
+
+Asgardians and Hydra get War Defense bonuses, so put them on defense. X-Force and Power Armor get War Offense bonuses, so put them on offense. The remaining two squads 
