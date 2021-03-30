@@ -21,12 +21,13 @@ Certain characters get improved abilities when used on War Offense. Some others 
 #### War Offense
 - Power Armor
 - X-Force
+- Fantastic Four (with Namor)
 
 #### War Defense
 - Asgardians
 - Emmarauders
 - Red Skull Hydra
-- Fantastic Four
+- Fantastic Four (with She-Hulk)
 - Mercenaries
 
 While it may be tempting to use your high-powered Asgardians or Emmarauders on offense, where you actually get to play them in battle, they really are more useful on defense. As an example, a 240K Asgardian team on offense can reliably take out a defending team of up to maybe 220K or so. On defense, that same Asgardian team is rated at about 280K, and will probably force the enemy to use a 300K+ team to reliably take it out.
