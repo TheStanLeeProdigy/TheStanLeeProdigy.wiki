@@ -30,15 +30,15 @@ Go down the list from top to bottom. Assign the first team to defense, then assi
 | Asgardians (236K)| Punfenders (183K) |
 | Sinister Six (139K) | X-Force (182K) |
 | Guardians (94K)| Power Armor (111K) |
-| Uncanny X-Men (81K) | Fantastic Four + She-Hulk (107K) |
+| Uncanny X-Men (81K) | _Fantastic Four + She-Hulk (107K)_ |
 | Young Avengers (51K) | Avengers (93K) |
-| Hand (32K) | Emmarauders (90K) |
-| | Red Skull Hydra (79K) |
+| Hand (32K) | _Emmarauders (90K)_ |
+| | _Red Skull Hydra (79K)_ |
 | | Zeme Hydra (63K) |
 | | S.H.I.E.L.D. (43K) |
 | | Supernatural (40K) |
 | | A.I.M. (31K) |
-| | Mercenaries (29K) |
+| | _Mercenaries (29K)_ |
 
 The ones listed in italics are teams that wound up assigned to the wrong mode based on their mode-specific bonuses.
 
