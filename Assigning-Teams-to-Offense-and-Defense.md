@@ -1,29 +1,27 @@
-# Assigning teams to offense or defense
-
-## Defense
+# Defense
 Your War defense consists of up to 8 teams (40 characters). Each character can only be used in one defense team, and any character assigned to a defense team cannot be used for offense. In addition to your roster, you will also have five default S.H.I.E.L.D. minions available to use in each defense team. A defense team can consist entirely of characters from your roster, entirely of S.H.I.E.L.D. defenders, or a mix.
 
-## Offense
+# Offense
 Any character not assigned to a defense team is available to attack on offense. Each character can only be used for one attack.
 
-## How to choose teams
+# How to choose teams
 The choice of which teams you use for offense and defense is ultimately up to you, but we've found that the following guidelines work best for our alliance in War:
 
-### No scrubs!
+## No scrubs!
 Any team with a power level under about 20K is pretty much useless for War. Any weaker than that on defense, and you might as well just use the default S.H.I.E.L.D. defense team. Any weaker than that on offense, and you won't be able to reliably defeat even the default S.H.I.E.L.D. defense team. If you're short on viable teams, consider putting just enough work into some of your weak teams to get them more powerful than those default S.H.I.E.L.D. teams. Gear tier 5, ability level 4/4/3/2 is usually enough for this.
 
-### Have at least eight offense teams
+## Have at least eight offense teams
 Over the course of each War, you'll get a total of 8 War Energy points to spend, one for each attack. This means that in order to use all of those free attacks, you'll need at least eight teams available on offense. If you're still kind of low level without much roster depth, it's OK to put most or all of your non-scrub teams on offense, even if it means that you'll be using the default S.H.I.E.L.D. defenders for your entire defense.
 
-### Respect War Offense and War Defense bonuses
+## Respect War Offense and War Defense bonuses
 Certain characters get improved abilities when used on War Offense. Some others get improved abilities when used on War Defense. These bonuses can make a team _much_ more effective when used in the mode that matches their extra abilities. Common teams with War Offense or War Defense bonuses include:
 
-#### War Offense
+### War Offense
 - Power Armor
 - X-Force
 - Fantastic Four (with Namor)
 
-#### War Defense
+### War Defense
 - Asgardians
 - Emmarauders
 - Red Skull Hydra
