@@ -9,4 +9,6 @@
 | Cleanup 1-3 | Robbiemo | Bountyhunter | Sehack |
 | Cleanup 4-6 | MrBronson27 | johnnypairofsox | Bledsoe10 |
 
+(_Italics_ denote Strike Team Captains)
+
 ![Ultimus VI raid map](https://cdn.discordapp.com/attachments/817408692697563226/833779049414524928/zzzzz1.png)
