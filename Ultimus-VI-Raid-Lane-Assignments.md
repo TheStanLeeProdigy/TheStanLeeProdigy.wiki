@@ -1,11 +1,11 @@
 | Lane | Strike Team 1 | Strike Team 2 | Strike Team 3 |
 |---|---|---|---|
-| 1 | _buckets_ | Chefwigs | Austin |
+| 1 | _buckets_ | _Distrix_ | _Dolfantye_ |
 | 2 | LuisG | Commander Eldon | mike |
 | 3 | Billy | Gigsdog | LukeyBoyo |
 | 4 | WestonJames | Commanderjim | pcrabeya |
 | 5 | Kenny909 | Commander | Daddy420 |
-| 6 | Nasty Butler | _Distrix_ | _Dolfantye_ |
+| 6 | Nasty Butler | Chefwigs | Austin |
 | Cleanup 1-3 | Robbiemo | Bountyhunter | Sehack |
 | Cleanup 4-6 | MrBronson27 | johnnypairofsox | Bledsoe10 |
 
