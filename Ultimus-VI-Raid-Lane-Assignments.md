@@ -1,7 +1,7 @@
 | Lane | Strike Team 1 | Strike Team 2 | Strike Team 3 |
 |---|---|---|---|
 | 1 | _buckets_ | _Distrix_ | _Dolfantye_ |
-| 2 | LuisG | Commander Eldon | mike |
+| 2 | LuisG | Commander Eldon | Rick |
 | 3 | Billy | Gigsdog | LukeyBoyo |
 | 4 | WestonJames | Commanderjim | pcrabeya |
 | 5 | Kenny909 | Commander | Daddy420 |
