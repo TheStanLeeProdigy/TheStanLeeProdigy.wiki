@@ -7,7 +7,7 @@
 | 5 | Kenny909 | Commander | Daddy420 |
 | 6 | Billy | Gigsdog | Austin |
 | Cleanup 1-3 | Nasty Butler | Bountyhunter | Sehack |
-| Cleanup 4-6 | Rick | Chefwigs | _Dolfantye_ |
+| Cleanup 4-6 | nicki | Chefwigs | _Dolfantye_ |
 
 (_Italics_ denote Strike Team Captains)
 
