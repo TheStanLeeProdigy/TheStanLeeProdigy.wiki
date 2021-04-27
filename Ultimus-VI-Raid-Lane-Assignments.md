@@ -3,8 +3,8 @@
 | 1 | _buckets_ | _Distrix_ | LukeyBoyo |
 | 2 | LuisG | Commander Eldon | pcrabeya |
 | 3 | Robbiemo | johnnypairofsox | MrBronson27 |
-| 4 | WestonJames | Commanderjim | Bledsoe10 |
-| 5 | Kenny909 | Commander | Daddy420 |
+| 4 | WestonJames | Commanderjim | Kenny909 |
+| 5 | Bledsoe10 | Commander | Daddy420 |
 | 6 | Billy | Gigsdog | Austin |
 | Cleanup 1-3 | Nasty Butler | Bountyhunter | Sehack |
 | Cleanup 4-6 | nicki | Chefwigs | _Dolfantye_ |
