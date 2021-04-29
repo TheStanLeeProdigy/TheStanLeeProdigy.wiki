@@ -6,7 +6,7 @@
 | 4 | WestonJames | Commanderjim | Kenny909 |
 | 5 | Bledsoe10 | Commander | Daddy420 |
 | 6 | Billy | Gigsdog | Austin |
-| Cleanup 1-3 | Nasty Butler | Bountyhunter | Sehack |
+| Cleanup 1-3 | Nasty Butler | CrKush | Sehack |
 | Cleanup 4-6 | nicki | Chefwigs | _Dolfantye_ |
 
 (_Italics_ denote Strike Team Captains)
