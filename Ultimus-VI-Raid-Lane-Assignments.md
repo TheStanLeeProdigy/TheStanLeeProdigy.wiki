@@ -1,13 +1,13 @@
 | Lane | Strike Team 1 | Strike Team 2 | Strike Team 3 |
 |---|---|---|---|
 | 1 | _buckets_ | _Distrix_ | LukeyBoyo |
-| 2 | LuisG | Commander Eldon | pcrabeya |
+| 2 | Luis G | Commander Eldon | pcrabeya |
 | 3 | Robbiemo | johnnypairofsox | MrBronson27 |
-| 4 | WestonJames | Commanderjim | Kenny909 |
+| 4 | ??? | Commanderjim | Kenny909 |
 | 5 | Bledsoe10 | Commander | Daddy420 |
 | 6 | Billy | Gigsdog | Austin |
-| Cleanup 1-3 | Nasty Butler | CrKush | Sehack |
-| Cleanup 4-6 | nicki | Chefwigs | _Dolfantye_ |
+| Cleanup 1-3 | Nasty Butler | ??? | Sehack |
+| Cleanup 4-6 | ??? | Chefwigs | _Dolfantye_ |
 
 (_Italics_ denote Strike Team Captains)
 
