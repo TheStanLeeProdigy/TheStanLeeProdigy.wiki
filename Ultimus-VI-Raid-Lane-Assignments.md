@@ -7,7 +7,7 @@
 | 5 | Bledsoe10 | Commander | Daddy420 |
 | 6 | Billy | Gigsdog | Austin |
 | Cleanup A | Nasty Butler | Chefwigs | _Dolfantye_ |
-| Cleanup B | ??? | Poseidon | ??? |
+| Cleanup B | ??? | Poseidon | Tahanos |
 
 (_Italics_ denote Strike Team Captains)
 
