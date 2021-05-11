@@ -4,7 +4,8 @@ Before you read anything else, please check out our [Alliance Expectations](http
 
 # Raid Lane Assignments
 
-[Ultimus VI](https://github.com/TheStanLeeProdigy/TheStanLeeProdigy/wiki/Ultimus-VI-Raid-Lane-Assignments)
+- [Ultimus VI](https://github.com/TheStanLeeProdigy/TheStanLeeProdigy/wiki/Ultimus-VI-Raid-Lane-Assignments)
+
 All other raids (Alpha, Beta, Gamma, Ultimus VII) are currently free-for-all, although this will change over time.
 
 # War Info
