@@ -3,11 +3,11 @@
 | 1 | _buckets_ | _Distrix_ | LukeyBoyo |
 | 2 | Luis G | Commander Eldon | pcrabeya |
 | 3 | Robbiemo | johnnypairofsox | MrBronson27 |
-| 4 | Oleh696 | Commanderjim | Kenny909 |
+| 4 | Nasty Butler | Commanderjim | Kenny909 |
 | 5 | Bledsoe10 | Commander | Daddy420 |
 | 6 | Billy | Gigsdog | Austin |
-| Cleanup A | Nasty Butler | Chefwigs | _Dolfantye_ |
-| Cleanup B | ??? | Poseidon | Tahanos |
+| Cleanup A | ??? | Chefwigs | _Dolfantye_ |
+| Cleanup B | ??? | ??? | ??? |
 
 (_Italics_ denote Strike Team Captains)
 
