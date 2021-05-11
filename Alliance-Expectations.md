@@ -3,7 +3,7 @@ We try to keep things chill, but we're here to be a competitive Alliance. We don
 Here's what we expect from all Alliance members:
 
 ## Join Discord
-Our Alliance uses the [Discord](https://discord.com/) chat app to communicate, because it's more powerful and flexible than the in-game Alliance Chat. We may occasionally chat in-game, but all the real planning, discussion, and coordination happens on Discord. To join Discord, [create a Discord account](https://discord.com/register) if you don't already have one, and then send an in-game message to `buckets` with your Discord user name and the four-digit code after it (e.g., `BigBaller#1234`). `buckets` will send you an invitation to our private Discord server.
+Our Alliance uses the [Discord](https://discord.com/) chat app to communicate, because it's more powerful and flexible than the in-game Alliance Chat. We may occasionally chat in-game, but all the real planning, discussion, and coordination happens on Discord. To join Discord, [create a Discord account](https://discord.com/register) if you don't already have one, and then send an in-game message to `Nasty Butler` with your Discord user name and the four-digit code after it (e.g., `BigBaller#1234`). `Nasty Butler` will send you an invitation to our private Discord server.
 
 You don't have to be logged into Discord all day, or even every day. We recommend just enabling notifications so you get a pop-up when you are mentioned by name in a chat message. Even if you get notified, don't feel like you need to respond. Expect most notifications to be something like "Hey @BigBaller, when you join the Raid, take lane 1 on Strike Team 1 because the warden confiscated `@buckets`' phone!".
 
@@ -20,3 +20,5 @@ We have assigned lanes for Ultimus VI Raids. See [here](https://github.com/TheSt
 
 ## Participate in War
 Winning in Alliance War requires everybody to set a defense and make attacks, but it's a great source of rewards: War Credits, War Gear Orbs, and T4 Ability Materials. Make sure you set up your War Defense teams. You only have to do this once; the assignments will remain in place until you update them. During the War, use up all of your free attacks (you get a total of 8 throughout the day), and focus on the targets designated by the officers.
+
+For details of how to set up your War offense and defense to fit with they Alliance's strategy, see [Assigning Teams to Offense and Defense](https://github.com/TheStanLeeProdigy/TheStanLeeProdigy/wiki/Assigning-Teams-to-Offense-and-Defense).
