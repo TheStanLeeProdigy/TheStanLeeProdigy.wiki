@@ -1,7 +1,7 @@
 | Lane | Strike Team 1 | Strike Team 2 | Strike Team 3 |
 |---|---|---|---|
 | 1 | _buckets_ | _Distrix_ | LukeyBoyo |
-| 2 | Commander [Glaive] + Truon | Commander Eldon | pcrabeya |
+| 2 | Commander [Glaive] + Truan | Commander Eldon | pcrabeya |
 | 3 | Robbiemo | johnnypairofsox | MrBronson27 |
 | 4 | Luis G | Commanderjim | Kenny909 |
 | 5 | Bledsoe10 | Commander [Beast] | Daddy420 |
