@@ -2,7 +2,7 @@
 |---|---|---|---|
 | 1 | _buckets_ | _Distrix_ | LukeyBoyo |
 | 2 | Commander [Glaive] + Truan | Commander Eldon | pcrabeya |
-| 3 | Robbiemo | johnnypairofsox | Tha Warhol |
+| 3 | Robbiemo | johnnypairofsox | Tha Wargod |
 | 4 | Luis G | Commanderjim | Kenny909 |
 | 5 | Bledsoe10 | Commander [Beast] | Daddy420 |
 | 6 | Billy | Gigsdog | Austin |
