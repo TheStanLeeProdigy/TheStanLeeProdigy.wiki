@@ -4,7 +4,7 @@
 | 2 | Commander [Glaive] + Truan | Commander Eldon | pcrabeya |
 | 3 | Robbiemo | johnnypairofsox | Tha Wargod |
 | 4 | Luis G | Commanderjim | Kenny909 |
-| 5 | Bledsoe10 | Commander [Beast] | Daddy420 |
+| 5 | Bledsoe10 | BeastOfTheEast | Daddy420 |
 | 6 | Billy | Gigsdog | Austin |
 | Cleanup A | Nasty Butler | Chefwigs | _Dolfantye_ |
 | Cleanup B | ??? | ??? | MrBronson27 |
