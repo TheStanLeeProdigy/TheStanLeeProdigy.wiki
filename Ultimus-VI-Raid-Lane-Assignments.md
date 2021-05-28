@@ -7,7 +7,7 @@
 | 5 | Bledsoe10 | BeastOfTheEast | Daddy420 |
 | 6 | Billy | Gigsdog | Austin |
 | Cleanup A | Nasty Butler | Chefwigs | _Dolfantye_ |
-| Cleanup B | Commander | Truan | MrBronson27 |
+| Cleanup B | Commander oxx | Truan | MrBronson27 |
 
 (_Italics_ denote Strike Team Captains)
 
