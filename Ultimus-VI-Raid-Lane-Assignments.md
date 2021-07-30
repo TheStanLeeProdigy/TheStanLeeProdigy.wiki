@@ -1,10 +1,10 @@
 | Lane | Strike Team 1 | Strike Team 2 | Strike Team 3 |
 |---|---|---|---|
 | 1 | Carter | Chumnugget420 | _LukeyBoyo_ |
-| 2 | BBCBudai | Alex | butters |
+| 2 | BBCBudai | @Work | butters |
 | 3 | LokDown | MurderHobo89 | BeastOfTheEast |
 | 4 | MrBronson27 | Bledsoe10 | Commander Rose|
-| 5 | Dame | @Work | Roadkill4596 |
+| 5 | Dame | Alex | Roadkill4596 |
 | 6 | HongTB | Nads | Commanderjim |
 | Cleanup | Nasty Butler | buckets | Austin |
 | Doowutchyalike | Dimension jumper | Avenger | |
