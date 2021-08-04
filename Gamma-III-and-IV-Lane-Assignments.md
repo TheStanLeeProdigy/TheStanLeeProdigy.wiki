@@ -3,11 +3,11 @@
 | 1 | | | |
 | 2 | | | |
 | 3 | | | |
-| 4 | Nasty Butler | Bledsoe10 | |
-| 5 | | | |
+| 4 | Nasty Butler | | |
+| 5 | | Bledsoe10 | |
 | 6 | | | |
 | 7 | | | |
-| Doowutchyalike | Carter<br>BBCBudai<br>LokDown<br>MrBronson27<br>Dame<br>HongTB<br>Dimension jumper | Chumnugget420<br>@Work<br>MurderHobo89<br>Alex<br>Nads<br>buckets<br>Avenger | LukeyBoyo<br>butters<br>BeastOfTheEast<br>Commander Rose<br>Roadkill4596<br>Commanderjim<br>Austin |
+| Doowutchyalike | Carter<br>BBCBudai<br>LokDown<br>MrBronson27<br>Killah k<br>HongTB<br>Dimension jumper | Chumnugget420<br>@Work<br>MurderHobo89<br>Alex<br>Nads<br>buckets<br>Dame | LukeyBoyo<br>butters<br>BeastOfTheEast<br>Commander Rose<br>Roadkill4596<br>Commanderjim<br>Austin<br>Commander Thick |
 
 (_Italics_ denote Strike Team Captains)
 
