@@ -4,10 +4,10 @@
 | 2 | BBCBudai | @Work | butters |
 | 3 | LokDown | MurderHobo89 | BeastOfTheEast |
 | 4 | MrBronson27 | Bledsoe10 | Commander Rose|
-| 5 | Dame | Alex | Roadkill4596 |
+| 5 | Killah k | Alex | Commander Thick |
 | 6 | HongTB | Nads | Commanderjim |
 | Cleanup | Nasty Butler | buckets | Austin |
-| Doowutchyalike | Dimension jumper | Avenger | |
+| Doowutchyalike | Dimension jumper | Dame | Roadkill4596 |
 
 (_Italics_ denote Strike Team Captains)
 
